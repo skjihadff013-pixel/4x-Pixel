@@ -1,0 +1,6 @@
+{
+  "appId": "com.fourx.pixelarena",
+  "appName": "4X PIXEL ARENA",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}

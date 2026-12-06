@@ -1,0 +1,18 @@
+{
+  "name": "4x-pixel-arena",
+  "version": "1.0.0",
+  "private": true,
+  "description": "4X PIXEL ARENA - 20 mini games",
+  "scripts": {
+    "start": "vite --host 0.0.0.0",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3",
+    "vite": "^6.4.1"
+  }
+}
